@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zafepay — Emails de bienvenida por rubro</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #f4f4f1;
+      color: #1a1a1a;
+      padding: 2.5rem 1.5rem;
+    }
+
+    h1 {
+      font-size: 15px;
+      font-weight: 500;
+      color: #888;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .case-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .case-label {
+      font-size: 11px;
+      font-weight: 500;
+      color: #888;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding-left: 4px;
+    }
+
+    .email-card {
+      background: #ffffff;
+      border-radius: 12px;
+      border: 1px solid #e5e5e0;
+      overflow: hidden;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    }
+
+    .email-header {
+      background: #111827;
+      padding: 1rem 1.25rem;
+    }
+
+    .logo {
+      color: #ffffff;
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: -0.3px;
+    }
+
+    .email-body {
+      padding: 1.5rem 1.25rem 1.25rem;
+    }
+
+    .email-saludo {
+      font-size: 14px;
+      line-height: 1.7;
+      color: #1a1a1a;
+      margin-bottom: 1.25rem;
+    }
+
+    .dato-block {
+      background: #f8f8f6;
+      border-left: 3px solid #111827;
+      border-radius: 0 8px 8px 0;
+      padding: 0.85rem 1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .dato-block em {
+      font-size: 13.5px;
+      line-height: 1.7;
+      color: #1a1a1a;
+      font-style: italic;
+    }
+
+    .fuente {
+      font-size: 10.5px;
+      color: #aaa;
+      padding-left: 4px;
+      margin-bottom: 1.25rem;
+      display: block;
+    }
+
+    .btn {
+      display: block;
+      background: #16a34a;
+      color: #ffffff;
+      text-align: center;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 500;
+      text-decoration: none;
+      margin-bottom: 1.1rem;
+    }
+
+    .firma {
+      font-size: 11.5px;
+      color: #aaa;
+      line-height: 1.6;
+    }
+
+    .firma strong {
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Zafepay · Emails de bienvenida por rubro</h1>
+
+  <div class="grid">
+
+    <!-- Consultorias -->
+    <div class="case-wrap">
+      <span class="case-label">Consultorías / Asesorías</span>
+      <div class="email-card">
+        <div class="email-header">
+          <span class="logo">Zafepay</span>
+        </div>
+        <div class="email-body">
+          <p class="email-saludo">Bienvenido/a a Zafepay. Estás a un paso de transformar la forma en que cobras — sin perseguir clientes, sin planillas, sin dolores de cabeza. Miles de negocios en Chile ya automatizaron sus cobros con nosotros. Ahora es tu turno.</p>
+          <div class="dato-block">
+            <em>El 61% de los consultores recibe pagos con retraso — un promedio de 14 días después de lo acordado. Con Zafepay, los cobros automatizados reducen esos atrasos hasta un 60%. Menos tiempo persiguiendo facturas, más tiempo haciendo lo que de verdad sabes hacer.</em>
+          </div>
+          <span class="fuente">Fuente: QuickBooks 2024 / Agiled</span>
+          <a class="btn" href="#">Agenda una reunión con nosotros →</a>
+          <p class="firma"><strong>Sigamos creciendo juntos,</strong><br>Equipo Zafepay</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ecommerce -->
+    <div class="case-wrap">
+      <span class="case-label">Ecommerce</span>
+      <div class="email-card">
+        <div class="email-header">
+          <span class="logo">Zafepay</span>
+        </div>
+        <div class="email-body">
+          <p class="email-saludo">Bienvenido/a a Zafepay. Estás a un paso de transformar la forma en que cobras — sin perseguir clientes, sin planillas, sin dolores de cabeza. Miles de negocios en Chile ya automatizaron sus cobros con nosotros. Ahora es tu turno.</p>
+          <div class="dato-block">
+            <em>Un cliente suscriptor compra entre 8 y 18 veces antes de abandonar. Uno que compró una sola vez: entre 1 y 1,5. Eso se traduce en un valor de vida 3 a 5 veces mayor. Con Zafepay, conectas tu tienda y empiezas a convertir compradores en suscriptores hoy mismo.</em>
+          </div>
+          <span class="fuente">Fuente: Eightx / Swell 2025</span>
+          <a class="btn" href="#">Agenda una reunión con nosotros →</a>
+          <p class="firma"><strong>Sigamos creciendo juntos,</strong><br>Equipo Zafepay</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Educación -->
+    <div class="case-wrap">
+      <span class="case-label">Educación</span>
+      <div class="email-card">
+        <div class="email-header">
+          <span class="logo">Zafepay</span>
+        </div>
+        <div class="email-body">
+          <p class="email-saludo">Bienvenido/a a Zafepay. Estás a un paso de transformar la forma en que cobras — sin perseguir clientes, sin planillas, sin dolores de cabeza. Miles de negocios en Chile ya automatizaron sus cobros con nosotros. Ahora es tu turno.</p>
+          <div class="dato-block">
+            <em>La morosidad en pagos educativos en Chile bordeó el 59% en 2024. Con Zafepay, los cobros automatizados y recordatorios preventivos reducen los atrasos hasta un 60% — y el 65-70% de los apoderados paga al primer aviso, sin que tengas que llamar a nadie.</em>
+          </div>
+          <span class="fuente">Fuente: Unholster / Agiled</span>
+          <a class="btn" href="#">Agenda una reunión con nosotros →</a>
+          <p class="firma"><strong>Sigamos creciendo juntos,</strong><br>Equipo Zafepay</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Inmobiliarias -->
+    <div class="case-wrap">
+      <span class="case-label">Inmobiliarias</span>
+      <div class="email-card">
+        <div class="email-header">
+          <span class="logo">Zafepay</span>
+        </div>
+        <div class="email-body">
+          <p class="email-saludo">Bienvenido/a a Zafepay. Estás a un paso de transformar la forma en que cobras — sin perseguir clientes, sin planillas, sin dolores de cabeza. Miles de negocios en Chile ya automatizaron sus cobros con nosotros. Ahora es tu turno.</p>
+          <div class="dato-block">
+            <em>Las plataformas de cobro recurrente reportan tasas de morosidad de apenas 1,67% en carteras inmobiliarias. Con Zafepay, automatizas cuotas, planes de pago y avisos — y liberas a tu equipo para cerrar más negocios en lugar de perseguir pagos.</em>
+          </div>
+          <span class="fuente">Fuente: Forpay Chile</span>
+          <a class="btn" href="#">Agenda una reunión con nosotros →</a>
+          <p class="firma"><strong>Sigamos creciendo juntos,</strong><br>Equipo Zafepay</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Default -->
+    <div class="case-wrap">
+      <span class="case-label">Default</span>
+      <div class="email-card">
+        <div class="email-header">
+          <span class="logo">Zafepay</span>
+        </div>
+        <div class="email-body">
+          <p class="email-saludo">Bienvenido/a a Zafepay. Estás a un paso de transformar la forma en que cobras — sin perseguir clientes, sin planillas, sin dolores de cabeza. Miles de negocios en Chile ya automatizaron sus cobros con nosotros. Ahora es tu turno.</p>
+          <div class="dato-block">
+            <em>Los negocios con suscripciones crecieron un 435% en la última década. La razón es simple: el 70% de sus ingresos viene de clientes que ya tienen. Con Zafepay, pasas de cobrar cuando puedes a tener ingresos predecibles todos los meses.</em>
+          </div>
+          <span class="fuente">Fuente: Swell / MarketingLTB 2025</span>
+          <a class="btn" href="#">Agenda una reunión con nosotros →</a>
+          <p class="firma"><strong>Sigamos creciendo juntos,</strong><br>Equipo Zafepay</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
